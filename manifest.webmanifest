@@ -1,0 +1,18 @@
+{
+  "name": "byy — personal chat",
+  "short_name": "byy chat",
+  "description": "A personal Messenger-style AI-inspired chat companion",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff3e9",
+  "theme_color": "#f2b8b2",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
